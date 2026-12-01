@@ -4,7 +4,7 @@ GOAL: install cinnamon UI and Firefox in this GitHub codespace then host its dis
 2.  you must install Firefox and unityhub
 3.  apps may not be sandboxed across multiple ports, it has to function as one whole Linux machine ecosystem with working browser links
 4.  newly launched apps must not be sandboxed on another port. working file browser links and working internet open links etc
-5.  remain at least 21GB of free space otherwise you fail
+5.  remain at least 21GB of free space otherwise you fail 20gb is fine 21 is awsome if its under20 clear debloat or tryh again
 
 # GO!
 (fast)
