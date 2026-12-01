@@ -5,4 +5,4 @@ GOAL: install cinnamon UI and Firefox in this GitHub codespace then host its dis
 3.  apps may not be sandboxed across multiple ports, it has to function as one whole Linux machine ecosystem with working browser links
 
 # GO!
-(commit changes must reflect exactly what changed)
+(fast)
